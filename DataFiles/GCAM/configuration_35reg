@@ -1,1 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration>
+	<Files>
+		<Value name="xmlInputFileName">../input_35reg_lac_chile_par_jkh/gcamdata/xml/modeltime.xml</Value>
+		<Value name="BatchFileName">batch_ag.xml</Value>
+		<Value name="policy-target-file">../input_35reg_lac_chile_par_jkh/policy/forcing_target_4p5.xml</Value>
+		<Value name="GHGInputFileName">../input_35reg_lac_chile_par_jkh/magicc/inputs/input_gases.emk</Value>
+		<Value write-output="1" append-scenario-name="0" name="xmldb-location">../output/database_35reg_chile_calib</Value>
+		<Value write-output="1" append-scenario-name="0" name="restart">./restart/restart</Value>
+		<Value write-output="1" append-scenario-name="1" name="xmlDebugFileName">debug.xml</Value>
+		<Value write-output="1" append-scenario-name="0" name="climatFileName">gas.emk</Value>
+		<Value write-output="1" append-scenario-name="1" name="costCurvesOutputFileName">cost_curves.xml</Value>
+		<Value write-output="1" append-scenario-name="0" name="batchCSVOutputFile">batch-csv-out.csv</Value>
+		<Value write-output="0" append-scenario-name="0" name="supplyDemandOutputFileName">SDCurves.csv</Value>
+		<Value write-output="0" append-scenario-name="0" name="flow-graph">gcam-flow-graph.dot</Value>
+		<Value write-output="0" append-scenario-name="0" name="dependencyGraphName">DependencyGraph.dot</Value>
+		<Value write-output="0" append-scenario-name="0" name="landAllocatorGraphName">LandAllocatorGraph.dot</Value>
+	</Files>
+	<ScenarioComponents>
+        <Value name = "climate">../input_35reg_lac_chile_par_jkh/gcamdata/xml/hector.xml</Value>
+		<Value name = "socioeconomics">../input_35reg_lac_chile_par_jkh/gcamdata/xml/socioeconomics_gSSP2.xml</Value>
+		<Value name = "resources">../input_35reg_lac_chile_par_jkh/gcamdata/xml/resources.xml</Value>
+		<Value name = "energy_supply">../input_35reg_lac_chile_par_jkh/gcamdata/xml/en_supply.xml</Value>
+		<Value name = "energy_transformation">../input_35reg_lac_chile_par_jkh/gcamdata/xml/en_transformation.xml</Value>
+		<!--Value name = "electricity">../input_35reg_lac_chile_par_jkh/gcamdata/xml/electricity.xml</Value-->
+		<!-- Addition -->
+		<!--  -->
+
+		<Value name = "elec_water_base">../input_35reg_lac_chile_par_jkh/gcamdata/xml/electricity_water.xml</Value>
+		<Value name = "heat">../input_35reg_lac_chile_par_jkh/gcamdata/xml/heat.xml</Value>
+		<Value name = "hydrogen">../input_35reg_lac_chile_par_jkh/gcamdata/xml/hydrogen.xml</Value>
+		<Value name = "energy_distribution">../input_35reg_lac_chile_par_jkh/gcamdata/xml/en_distribution.xml</Value>
+		<Value name = "other_industry">../input_35reg_lac_chile_par_jkh/gcamdata/xml/other_industry.xml</Value>
+		<Value name = "industry_income_elas">../input_35reg_lac_chile_par_jkh/gcamdata/xml/other_industry_incelas_gssp2.xml</Value>
+ 		<Value name = "iron_steel">../input_35reg_lac_chile_par_jkh/gcamdata/xml/iron_steel.xml</Value>
+		<Value name = "iron_steel_income_elas">../input_35reg_lac_chile_par_jkh/gcamdata/xml/iron_steel_incelas_gssp2.xml</Value>   
+ 		<Value name = "Off_road">../input_35reg_lac_chile_par_jkh/gcamdata/xml/Off_road.xml</Value>
+		<Value name = "Off_road_income_elas">../input_35reg_lac_chile_par_jkh/gcamdata/xml/Off_road_incelas_gssp2.xml</Value>  
+ 		<Value name = "chemical">../input_35reg_lac_chile_par_jkh/gcamdata/xml/chemical.xml</Value>
+		<Value name = "chemical_income_elas">../input_35reg_lac_chile_par_jkh/gcamdata/xml/chemical_incelas_gssp2.xml</Value>   
+ 		<Value name = "aluminum">../input_35reg_lac_chile_par_jkh/gcamdata/xml/aluminum.xml</Value>
+		<Value name = "aluminum_income_elas">../input_35reg_lac_chile_par_jkh/gcamdata/xml/aluminum_incelas_gssp2.xml</Value> 
+		<Value name = "cement">../input_35reg_lac_chile_par_jkh/gcamdata/xml/cement.xml</Value>
+		<Value name = "cement_income_elas">../input_35reg_lac_chile_par_jkh/gcamdata/xml/cement_incelas_gssp2.xml</Value>
+		<Value name = "fertilizer_energy">../input_35reg_lac_chile_par_jkh/gcamdata/xml/en_Fert.xml</Value>
+		<Value name = "hddcdd">../input_35reg_lac_chile_par_jkh/gcamdata/xml/HDDCDD_constdd_no_GCM.xml</Value>
+		<Value name = "building">../input_35reg_lac_chile_par_jkh/gcamdata/xml/building_det.xml</Value>
+		<Value name = "transportation">../input_35reg_lac_chile_par_jkh/gcamdata/xml/transportation_UCD_CORE.xml</Value>
+		<Value name = "carbon_content">../input_35reg_lac_chile_par_jkh/gcamdata/xml/Ccoef.xml</Value>
+		<Value name = "carbon_storage">../input_35reg_lac_chile_par_jkh/gcamdata/xml/Cstorage.xml</Value>
+
+
+		<Value name = "ag_base">../input_35reg_lac_chile_par_jkh/gcamdata/xml/ag_For_Past_bio_base_IRR_MGMT.xml</Value>
+		<Value name = "ag_cost">../input_35reg_lac_chile_par_jkh/gcamdata/xml/ag_cost_IRR_MGMT.xml</Value>
+		<Value name = "ag_prodchange">../input_35reg_lac_chile_par_jkh/gcamdata/xml/ag_prodchange_ref_IRR_MGMT.xml</Value>
+		<Value name = "residue_bio">../input_35reg_lac_chile_par_jkh/gcamdata/xml/resbio_input_IRR_MGMT.xml</Value>
+		<Value name = "animal">../input_35reg_lac_chile_par_jkh/gcamdata/xml/an_input.xml</Value>
+		<Value name = "fertilizer">../input_35reg_lac_chile_par_jkh/gcamdata/xml/ag_Fert_IRR_MGMT.xml</Value>
+		<Value name = "land1">../input_35reg_lac_chile_par_jkh/gcamdata/xml/land_input_1.xml</Value>
+		<Value name = "land2">../input_35reg_lac_chile_par_jkh/gcamdata/xml/land_input_2.xml</Value>
+		<Value name = "land3">../input_35reg_lac_chile_par_jkh/gcamdata/xml/land_input_3_IRR.xml</Value>
+		<Value name = "land4">../input_35reg_lac_chile_par_jkh/gcamdata/xml/land_input_4_IRR_MGMT.xml</Value>
+		<Value name = "land5">../input_35reg_lac_chile_par_jkh/gcamdata/xml/land_input_5_IRR_MGMT.xml</Value>
+		<Value name = "protected_land2">../input_35reg_lac_chile_par_jkh/gcamdata/xml/protected_land_input_2.xml</Value>
+		<Value name = "protected_land3">../input_35reg_lac_chile_par_jkh/gcamdata/xml/protected_land_input_3.xml</Value>
+		<Value name = "demand">../input_35reg_lac_chile_par_jkh/gcamdata/xml/ag_an_demand_input.xml</Value>
+		<Value name = "bio_trade">../input_35reg_lac_chile_par_jkh/gcamdata/xml/bio_trade.xml</Value>
+		<Value name = "ag_trade">../input_35reg_lac_chile_par_jkh/gcamdata/xml/ag_trade.xml</Value>
+
+		<Value name = "unlim_supply_water">../input_35reg_lac_chile_par_jkh/gcamdata/xml/unlimited_water_supply.xml</Value>
+		<Value name = "water_supply">../input_35reg_lac_chile_par_jkh/gcamdata/xml/water_supply_constrained.xml</Value>
+		<Value name = "water_desal">../input_35reg_lac_chile_par_jkh/gcamdata/xml/desalination.xml</Value>
+		<Value name = "water_td">../input_35reg_lac_chile_par_jkh/gcamdata/xml/water_td.xml</Value>
+		<Value name = "efw_coefs">../input_35reg_lac_chile_par_jkh/gcamdata/xml/EFW_input_coefs.xml</Value>
+		<Value name = "efw_irr">../input_35reg_lac_chile_par_jkh/gcamdata/xml/EFW_irrigation.xml</Value>
+		<Value name = "efw_mfg">../input_35reg_lac_chile_par_jkh/gcamdata/xml/EFW_manufacturing.xml</Value>
+		<Value name = "efw_muni">../input_35reg_lac_chile_par_jkh/gcamdata/xml/EFW_municipal.xml</Value>
+		<Value name = "ag_water">../input_35reg_lac_chile_par_jkh/gcamdata/xml/ag_water_input_IRR_MGMT.xml</Value>
+		<Value name = "elec_water_coef">../input_35reg_lac_chile_par_jkh/gcamdata/xml/electricity_water_coefs.xml</Value>
+		<Value name = "ind_water">../input_35reg_lac_chile_par_jkh/gcamdata/xml/water_demand_industry.xml</Value>
+		<Value name = "an_water">../input_35reg_lac_chile_par_jkh/gcamdata/xml/water_demand_livestock.xml</Value>
+		<Value name = "municipal_water">../input_35reg_lac_chile_par_jkh/gcamdata/xml/water_demand_municipal.xml</Value>
+		<Value name = "primary_ene_water">../input_35reg_lac_chile_par_jkh/gcamdata/xml/water_demand_primary.xml</Value>
+
+		<Value name = "ind_urb_proc">../input_35reg_lac_chile_par_jkh/gcamdata/xml/ind_urb_processing_sectors.xml</Value>
+		<Value name = "nonco2_energy">../input_35reg_lac_chile_par_jkh/gcamdata/xml/all_energy_emissions.xml</Value>
+		<Value name = "nonco2_fgas">../input_35reg_lac_chile_par_jkh/gcamdata/xml/all_fgas_emissions.xml</Value>
+		<Value name = "nonco2_unmgd">../input_35reg_lac_chile_par_jkh/gcamdata/xml/all_unmgd_emissions.xml</Value>
+		<Value name = "nonco2_aglu">../input_35reg_lac_chile_par_jkh/gcamdata/xml/all_aglu_emissions_IRR_MGMT.xml</Value>
+		<Value name = "nonco2_aglu_prot">../input_35reg_lac_chile_par_jkh/gcamdata/xml/all_protected_unmgd_emissions.xml</Value>
+		<Value name = "nonco2_em_controls">../input_35reg_lac_chile_par_jkh/gcamdata/xml/emission_factor_controls.xml</Value>
+		
+		<!-- Global nonCO2 GHG MAC files -->
+		<Value name = "nonco2_energy">../input_35reg_lac_chile_par_jkh/gcamdata/xml/all_energy_emissions_MAC.xml</Value>
+		<Value name = "nonco2_fgas">../input_35reg_lac_chile_par_jkh/gcamdata/xml/all_fgas_emissions_MAC.xml</Value>
+		<Value name = "nonco2_aglu">../input_35reg_lac_chile_par_jkh/gcamdata/xml/all_aglu_emissions_IRR_MGMT_MAC.xml</Value> 
+		<Value name = "nonco2_proc">../input_35reg_lac_chile_par_jkh/gcamdata/xml/ind_urb_processing_sectors_MAC.xml</Value> 
+		
+		<Value name = "bio_feedstock_limit">../input_35reg_lac_chile_par_jkh/gcamdata/xml/liquids_limits.xml</Value>
+		<Value name = "bio_elec_w_feed_limit">../input_35reg_lac_chile_par_jkh/gcamdata/xml/water_elec_liquids_limits.xml</Value>
+		<Value name = "bio_neg_emiss_budget">../input_35reg_lac_chile_par_jkh/gcamdata/xml/negative_emissions_budget_gSSP2.xml</Value>
+		<Value name = "bio_externality">../input_35reg_lac_chile_par_jkh/gcamdata/xml/bio_externality.xml</Value>
+
+    <Value name = "wind_update">../input_35reg_lac_chile_par_jkh/gcamdata/xml/onshore_wind.xml</Value>
+		<Value name = "solver">../input_35reg_lac_chile_par_jkh/solution/cal_broyden_config.xml</Value>
+
+  
+		<!-- Addition -->
+		<Value name = "PELP_pop">../input_35reg_lac_chile_par_jkh/gcamdata/xml/addon_chile_calib/Population_Chile.xml</Value>
+		<Value name = "PELP_GDP">../input_35reg_lac_chile_par_jkh/gcamdata/xml/addon_chile_calib/GDP_Chile_BaseCase.xml</Value>
+		<!--  -->
+		<Value name = "elec_2015_adj">../input_35reg_lac_chile_par_jkh/gcamdata/xml/addon_chile_calib/elec_price_adjustment.xml</Value>
+		<Value name = "oil_adj">../input_35reg_lac_chile_par_jkh/gcamdata/xml/addon_chile_calib/Oilprice_costadder_FF.xml</Value>
+		<Value name = "hydro_calibration">../input_35reg_lac_chile_par_jkh/gcamdata/xml/addon_chile_calib/Hydro_Chile.xml</Value>
+		<Value name = "solar_cost">../input_35reg_lac_chile_par_jkh/gcamdata/xml/addon_chile_calib/solar_CostOvernight_BaseCase_V3.xml</Value>
+		<Value name = "wind_cost">../input_35reg_lac_chile_par_jkh/gcamdata/xml/addon_chile_calib/wind_CostOvernight_BaseCase_V2.xml</Value>
+		<Value name = "NCRE_SW">../input_35reg_lac_chile_par_jkh/gcamdata/xml/addon_chile_calib/NCRE_SW.xml</Value>
+		<Value name = "nuc_adj">../input_35reg_lac_chile_par_jkh/gcamdata/xml/addon_chile_calib/Nuclearprice_costadder_FF.xml</Value>	
+
+		<Value name = "NCRE_cf">../input_35reg_lac_chile_par_jkh/gcamdata/xml/addon_chile_calib/Capacity_Factors.xml</Value>
+		<Value name = "bio_ceiling">../input_35reg_lac_chile_par_jkh/gcamdata/xml/addon_chile_calib/bio-elec-constraint_1x2020_modify.xml</Value>	
+		<Value name = "bio_ceiling_mkt">../input_35reg_lac_chile_par_jkh/gcamdata/xml/addon_chile_calib/bio-elec-constraint-link.xml</Value>
+
+
+       		
+		
+
+
+		
+	</ScenarioComponents>
+	<Strings>
+		<Value name="scenarioName">chile_calib_gas</Value>
+		<Value name="debug-region">Chile</Value>
+		<Value name="MAGICC-input-dir">../input_35reg_lac_chile_par_jkh/magicc/inputs</Value>
+		<Value name="MAGICC-output-dir">../output</Value>
+		<Value name="AbatedGasForCostCurves">CO2</Value>
+	</Strings>
+	<Bools>
+		<Value name="CalibrationActive">1</Value>
+		<Value name="BatchMode">0</Value>
+		<Value name="find-path">0</Value>
+		<Value name="createCostCurve">0</Value>
+		<Value name="debugChecking">0</Value>
+		<Value name="simulActive">1</Value>
+		<Value name="PrintValuesOnGraphs">1</Value>
+		<Value name="ShowNullPaths">0</Value>
+		<Value name="PrintPrices">1</Value>
+		<Value name="QuitFirstFailure">0</Value>
+	</Bools>
+	<Ints>
+		<Value name="numMarketsToFindSD">10</Value>
+		<Value name="numPointsForSD">21</Value>
+		<Value name="numPointsForCO2CostCurve">5</Value>
+		<Value name="carbon-output-start-year">1705</Value>
+		<Value name="climateOutputInterval">5</Value>
+		<Value name="parallel-grain-size">50</Value>
+		<Value name="stop-period">-1</Value>
+		<Value name="stop-year">-1</Value>
+		<Value name="restart-period">-1</Value>
+		<Value name="restart-year">-1</Value>
+		<Value name="max-parallelism">-1</Value>
+	</Ints>
+	<Doubles>
+	</Doubles>
+</Configuration>
 
