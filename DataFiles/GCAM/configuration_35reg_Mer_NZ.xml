@@ -105,23 +105,13 @@
        		<Value name = "wind_update">../input_35reg_lac_chile_par_jkh/gcamdata/xml/onshore_wind.xml</Value>
 		<Value name = "solver">../input_35reg_lac_chile_par_jkh/gcamdata/xml/GCAM_LAC35_scenario_files/cal_broyden_config_100000.xml</Value>
 
-       		<!-- Modifications for Paraguay gas processign errors  -->
-		<!--<Value name = "gas_update">../input_35reg_lac_chile_par_jkh/gcamdata/xml/gasproc_addon_paraguay_sw.xml</Value>-->
-       		<!--<Value name = "gas_update1">../input_35reg_lac_chile_par_jkh/gcamdata/xml/gasproc_addon_paraguay_in.xml</Value>-->
+
 		
 		<!-- Addition -->
 		<Value name = "PELP_pop">../input_35reg_lac_chile_par_jkh/gcamdata/xml/addon_chile_calib/Population_Chile.xml</Value>
 		<Value name = "PELP_GDP">../input_35reg_lac_chile_par_jkh/gcamdata/xml/addon_chile_calib/GDP_Chile_BaseCase.xml</Value>
 		<!--  -->
 		<Value name = "elec_2015_adj">../input_35reg_lac_chile_par_jkh/gcamdata/xml/addon_chile_calib/elec_price_adjustment.xml</Value>
-		<!-- adding on the electricity generation calibration files -->
-		<!--<Value name = "hydro_chile">../input_35reg_lac_chile_par_jkh/gcamdata/xml/addon_chile_calib/Hydro_Chile.xml</Value>--><!-- worked with simple hydro_chile-->
-		<!--<Value name = "wind_chile">../input_35reg_lac_chile_par_jkh/gcamdata/xml/addon_chile_calib/Wind_Chile.xml</Value>-->
-		<!--<Value name = "solar_chile">../input_35reg_lac_chile_par_jkh/gcamdata/xml/addon_chile_calib/Solar_Chile.xml</Value>-->
-		<!--<Value name = "geo_chile">../input_35reg_lac_chile_par_jkh/gcamdata/xml/addon_chile_calib/Geothermal_Chile.xml</Value>-->
-		<!--<Value name = "restrict_RFPV_chile">../input_35reg_lac_chile_par_jkh/gcamdata/xml/addon_chile_calib/Restrict_RooftopPV_Chile.xml</Value>-->
-		<!--<Value name = "restrict_coal_chile">../input_35reg_lac_chile_par_jkh/gcamdata/xml/addon_chile_calib/Restrict_Coal_Chile.xml</Value>-->
-		<!--<Value name = "refinedliquid_chile">../input_35reg_lac_chile_par_jkh/gcamdata/xml/addon_chile_calib/RL_Chile.xml</Value>--><!-- causes calibration errors fo Chile-->
 		<Value name = "oil_adj">../input_35reg_lac_chile_par_jkh/gcamdata/xml/addon_chile_calib/Oilprice_costadder_FF.xml</Value>
 		<Value name = "hydro_calibration">../input_35reg_lac_chile_par_jkh/gcamdata/xml/addon_chile_calib/Hydro_Chile.xml</Value>
 		<Value name = "solar_cost">../input_35reg_lac_chile_par_jkh/gcamdata/xml/addon_chile_calib/solar_CostOvernight_BaseCase_V3.xml</Value>
@@ -144,7 +134,6 @@
 
         <Value name = "row_pol">../input_35reg_lac_chile_par_jkh/gcamdata/xml/GCAM_LAC35_scenario_files/ROW_GHG_constraint_2055.xml</Value>
         <Value name = "row_pol_link">../input_35reg_lac_chile_par_jkh/gcamdata/xml/GCAM_LAC35_scenario_files/ROW_ghg_link.xml</Value>
-       		       	<!--<Value name = "dac">../input_35reg_lac_chile_par_jkh/gcamdata/xml/dac_ssp2.xml</Value>-->
 
 		
 
