@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?><scenario>
+    <world>
+      <region name="Chile">
+            <pass-through-sector name="electricity">
+                <subsector name="wind">
+                    <stub-technology name="wind">
+                    <period year="2020">
+                        <input-capital name="capital">
+                            <capital-overnight>253.6</capital-overnight>
+                        </input-capital>
+                    </period>
+                    <period year="2025">
+                        <input-capital name="capital">
+                            <capital-overnight>234.5</capital-overnight>
+                        </input-capital>
+                    </period>
+                    <period year="2030">
+                        <input-capital name="capital">
+                            <capital-overnight>212.1</capital-overnight>
+                        </input-capital>
+                    </period>
+                    <period year="2035">
+                        <input-capital name="capital">
+                            <capital-overnight>196.1</capital-overnight>
+                        </input-capital>
+                    </period>
+                    <period year="2040">
+                        <input-capital name="capital">
+                            <capital-overnight>187.6</capital-overnight>
+                        </input-capital>
+                    </period>
+                    <period year="2045">
+                        <input-capital name="capital">
+                            <capital-overnight>181.9</capital-overnight>
+                        </input-capital>
+                    </period>
+                    <period year="2050">
+                        <input-capital name="capital">
+                            <capital-overnight>177.1</capital-overnight>
+                        </input-capital>
+                    </period>
+                    </stub-technology>
+					<stub-technology name="wind_storage">
+                    <period year="2020">
+                        <input-capital name="capital">
+                            <capital-overnight>890.7</capital-overnight>
+                        </input-capital>
+                    </period>
+                    <period year="2025">
+                        <input-capital name="capital">
+                            <capital-overnight>776.8</capital-overnight>
+                        </input-capital>
+                    </period>
+                    <period year="2030">
+                        <input-capital name="capital">
+                            <capital-overnight>661.5</capital-overnight>
+                        </input-capital>
+                    </period>
+                    <period year="2035">
+                        <input-capital name="capital">
+                            <capital-overnight>579.8</capital-overnight>
+                        </input-capital>
+                    </period>
+                    <period year="2040">
+                        <input-capital name="capital">
+                            <capital-overnight>528.1</capital-overnight>
+                        </input-capital>
+                    </period>
+                    <period year="2045">
+                        <input-capital name="capital">
+                            <capital-overnight>490.8</capital-overnight>
+                        </input-capital>
+                    </period>
+                    <period year="2050">
+                        <input-capital name="capital">
+                            <capital-overnight>459.5</capital-overnight>
+                        </input-capital>
+                    </period>
+                    </stub-technology>
+                    </subsector>
+            </pass-through-sector>       
+        </region>
+    </world>
+</scenario>

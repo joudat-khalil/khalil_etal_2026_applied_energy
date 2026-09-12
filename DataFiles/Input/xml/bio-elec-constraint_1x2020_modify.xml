@@ -1,0 +1,425 @@
+<?xml version="1.0" encoding="UTF-8"?><scenario>
+    <world>
+        <region name="Chile">
+            <policy-portfolio-standard name="bio-elec-constraint">
+                <market>Chile</market>
+                <policyType>tax</policyType>
+                <constraint year="2020">0.015</constraint>
+                <constraint year="2025">0.015</constraint>
+                <constraint year="2030">0.015</constraint>
+                <constraint year="2035">0.015</constraint>
+                <constraint year="2040">0.015</constraint>
+                <constraint year="2045">0.015</constraint>
+                <constraint year="2050">0.015</constraint>
+            </policy-portfolio-standard>
+        </region>
+        <region name="USA">
+            <policy-portfolio-standard name="bio-elec-constraint">
+                <market>USA</market>
+                <policyType>tax</policyType>
+                <constraint year="2025">30</constraint>
+                <constraint year="2030">30</constraint>
+                <constraint year="2035">30</constraint>
+                <constraint year="2040">30</constraint>
+                <constraint year="2045">30</constraint>
+                <constraint year="2050">30</constraint>
+            </policy-portfolio-standard>
+        </region>
+        <region name="Africa_Eastern">
+            <policy-portfolio-standard name="bio-elec-constraint">
+                <market>Africa_Eastern</market>
+                <policyType>tax</policyType>
+                <constraint year="2025">30</constraint>
+                <constraint year="2030">30</constraint>
+                <constraint year="2035">30</constraint>
+                <constraint year="2040">30</constraint>
+                <constraint year="2045">30</constraint>
+                <constraint year="2050">30</constraint>
+            </policy-portfolio-standard>
+        </region>
+        <region name="Africa_Northern">
+            <policy-portfolio-standard name="bio-elec-constraint">
+                <market>Africa_Northern</market>
+                <policyType>tax</policyType>
+                <constraint year="2025">30</constraint>
+                <constraint year="2030">30</constraint>
+                <constraint year="2035">30</constraint>
+                <constraint year="2040">30</constraint>
+                <constraint year="2045">30</constraint>
+                <constraint year="2050">30</constraint>
+            </policy-portfolio-standard>
+        </region>
+        <region name="Africa_Southern">
+            <policy-portfolio-standard name="bio-elec-constraint">
+                <market>Africa_Southern</market>
+                <policyType>tax</policyType>
+                <constraint year="2025">30</constraint>
+                <constraint year="2030">30</constraint>
+                <constraint year="2035">30</constraint>
+                <constraint year="2040">30</constraint>
+                <constraint year="2045">30</constraint>
+                <constraint year="2050">30</constraint>
+            </policy-portfolio-standard>
+        </region>
+        <region name="Africa_Western">
+            <policy-portfolio-standard name="bio-elec-constraint">
+                <market>Africa_Western</market>
+                <policyType>tax</policyType>
+                <constraint year="2025">30</constraint>
+                <constraint year="2030">30</constraint>
+                <constraint year="2035">30</constraint>
+                <constraint year="2040">30</constraint>
+                <constraint year="2045">30</constraint>
+                <constraint year="2050">30</constraint>
+            </policy-portfolio-standard>
+        </region>
+        <region name="Australia_NZ">
+            <policy-portfolio-standard name="bio-elec-constraint">
+                <market>Australia_NZ</market>
+                <policyType>tax</policyType>
+                <constraint year="2025">30</constraint>
+                <constraint year="2030">30</constraint>
+                <constraint year="2035">30</constraint>
+                <constraint year="2040">30</constraint>
+                <constraint year="2045">30</constraint>
+                <constraint year="2050">30</constraint>
+            </policy-portfolio-standard>
+        </region>
+        <region name="Brazil">
+            <policy-portfolio-standard name="bio-elec-constraint">
+                <market>Brazil</market>
+                <policyType>tax</policyType>
+                <constraint year="2025">30</constraint>
+                <constraint year="2030">30</constraint>
+                <constraint year="2035">30</constraint>
+                <constraint year="2040">30</constraint>
+                <constraint year="2045">30</constraint>
+                <constraint year="2050">30</constraint>
+            </policy-portfolio-standard>
+        </region>
+        <region name="Canada">
+            <policy-portfolio-standard name="bio-elec-constraint">
+                <market>Canada</market>
+                <policyType>tax</policyType>
+                <constraint year="2025">30</constraint>
+                <constraint year="2030">30</constraint>
+                <constraint year="2035">30</constraint>
+                <constraint year="2040">30</constraint>
+                <constraint year="2045">30</constraint>
+                <constraint year="2050">30</constraint>
+            </policy-portfolio-standard>
+        </region>
+        <region name="Central America and Caribbean">
+            <policy-portfolio-standard name="bio-elec-constraint">
+                <market>Central America and Caribbean</market>
+                <policyType>tax</policyType>
+                <constraint year="2025">30</constraint>
+                <constraint year="2030">30</constraint>
+                <constraint year="2035">30</constraint>
+                <constraint year="2040">30</constraint>
+                <constraint year="2045">30</constraint>
+                <constraint year="2050">30</constraint>
+            </policy-portfolio-standard>
+        </region>
+        <region name="Central Asia">
+            <policy-portfolio-standard name="bio-elec-constraint">
+                <market>Central Asia</market>
+                <policyType>tax</policyType>
+                <constraint year="2025">30</constraint>
+                <constraint year="2030">30</constraint>
+                <constraint year="2035">30</constraint>
+                <constraint year="2040">30</constraint>
+                <constraint year="2045">30</constraint>
+                <constraint year="2050">30</constraint>
+            </policy-portfolio-standard>
+        </region>
+        <region name="China">
+            <policy-portfolio-standard name="bio-elec-constraint">
+                <market>China</market>
+                <policyType>tax</policyType>
+                <constraint year="2025">30</constraint>
+                <constraint year="2030">30</constraint>
+                <constraint year="2035">30</constraint>
+                <constraint year="2040">30</constraint>
+                <constraint year="2045">30</constraint>
+                <constraint year="2050">30</constraint>
+            </policy-portfolio-standard>
+        </region>
+        <region name="EU-12">
+            <policy-portfolio-standard name="bio-elec-constraint">
+                <market>EU-12</market>
+                <policyType>tax</policyType>
+                <constraint year="2025">30</constraint>
+                <constraint year="2030">30</constraint>
+                <constraint year="2035">30</constraint>
+                <constraint year="2040">30</constraint>
+                <constraint year="2045">30</constraint>
+                <constraint year="2050">30</constraint>
+            </policy-portfolio-standard>
+        </region>
+        <region name="EU-15">
+            <policy-portfolio-standard name="bio-elec-constraint">
+                <market>EU-15</market>
+                <policyType>tax</policyType>
+                <constraint year="2025">30</constraint>
+                <constraint year="2030">30</constraint>
+                <constraint year="2035">30</constraint>
+                <constraint year="2040">30</constraint>
+                <constraint year="2045">30</constraint>
+                <constraint year="2050">30</constraint>
+            </policy-portfolio-standard>
+        </region>
+        <region name="Europe_Eastern">
+            <policy-portfolio-standard name="bio-elec-constraint">
+                <market>Europe_Eastern</market>
+                <policyType>tax</policyType>
+                <constraint year="2025">30</constraint>
+                <constraint year="2030">30</constraint>
+                <constraint year="2035">30</constraint>
+                <constraint year="2040">30</constraint>
+                <constraint year="2045">30</constraint>
+                <constraint year="2050">30</constraint>
+            </policy-portfolio-standard>
+        </region>
+        <region name="Europe_Non_EU">
+            <policy-portfolio-standard name="bio-elec-constraint">
+                <market>Europe_Non_EU</market>
+                <policyType>tax</policyType>
+                <constraint year="2025">30</constraint>
+                <constraint year="2030">30</constraint>
+                <constraint year="2035">30</constraint>
+                <constraint year="2040">30</constraint>
+                <constraint year="2045">30</constraint>
+                <constraint year="2050">30</constraint>
+            </policy-portfolio-standard>
+        </region>
+        <region name="European Free Trade Association">
+            <policy-portfolio-standard name="bio-elec-constraint">
+                <market>European Free Trade Association</market>
+                <policyType>tax</policyType>
+                <constraint year="2025">30</constraint>
+                <constraint year="2030">30</constraint>
+                <constraint year="2035">30</constraint>
+                <constraint year="2040">30</constraint>
+                <constraint year="2045">30</constraint>
+                <constraint year="2050">30</constraint>
+            </policy-portfolio-standard>
+        </region>
+        <region name="India">
+            <policy-portfolio-standard name="bio-elec-constraint">
+                <market>India</market>
+                <policyType>tax</policyType>
+                <constraint year="2025">30</constraint>
+                <constraint year="2030">30</constraint>
+                <constraint year="2035">30</constraint>
+                <constraint year="2040">30</constraint>
+                <constraint year="2045">30</constraint>
+                <constraint year="2050">30</constraint>
+            </policy-portfolio-standard>
+        </region>
+        <region name="Indonesia">
+            <policy-portfolio-standard name="bio-elec-constraint">
+                <market>Indonesia</market>
+                <policyType>tax</policyType>
+                <constraint year="2025">30</constraint>
+                <constraint year="2030">30</constraint>
+                <constraint year="2035">30</constraint>
+                <constraint year="2040">30</constraint>
+                <constraint year="2045">30</constraint>
+                <constraint year="2050">30</constraint>
+            </policy-portfolio-standard>
+        </region>
+        <region name="Japan">
+            <policy-portfolio-standard name="bio-elec-constraint">
+                <market>Japan</market>
+                <policyType>tax</policyType>
+                <constraint year="2025">30</constraint>
+                <constraint year="2030">30</constraint>
+                <constraint year="2035">30</constraint>
+                <constraint year="2040">30</constraint>
+                <constraint year="2045">30</constraint>
+                <constraint year="2050">30</constraint>
+            </policy-portfolio-standard>
+        </region>
+        <region name="Mexico">
+            <policy-portfolio-standard name="bio-elec-constraint">
+                <market>Mexico</market>
+                <policyType>tax</policyType>
+                <constraint year="2025">30</constraint>
+                <constraint year="2030">30</constraint>
+                <constraint year="2035">30</constraint>
+                <constraint year="2040">30</constraint>
+                <constraint year="2045">30</constraint>
+                <constraint year="2050">30</constraint>
+            </policy-portfolio-standard>
+        </region>
+        <region name="Middle East">
+            <policy-portfolio-standard name="bio-elec-constraint">
+                <market>Middle East</market>
+                <policyType>tax</policyType>
+                <constraint year="2025">30</constraint>
+                <constraint year="2030">30</constraint>
+                <constraint year="2035">30</constraint>
+                <constraint year="2040">30</constraint>
+                <constraint year="2045">30</constraint>
+                <constraint year="2050">30</constraint>
+            </policy-portfolio-standard>
+        </region>
+        <region name="Pakistan">
+            <policy-portfolio-standard name="bio-elec-constraint">
+                <market>Pakistan</market>
+                <policyType>tax</policyType>
+                <constraint year="2025">30</constraint>
+                <constraint year="2030">30</constraint>
+                <constraint year="2035">30</constraint>
+                <constraint year="2040">30</constraint>
+                <constraint year="2045">30</constraint>
+                <constraint year="2050">30</constraint>
+            </policy-portfolio-standard>
+        </region>
+        <region name="Russia">
+            <policy-portfolio-standard name="bio-elec-constraint">
+                <market>Russia</market>
+                <policyType>tax</policyType>
+                <constraint year="2025">30</constraint>
+                <constraint year="2030">30</constraint>
+                <constraint year="2035">30</constraint>
+                <constraint year="2040">30</constraint>
+                <constraint year="2045">30</constraint>
+                <constraint year="2050">30</constraint>
+            </policy-portfolio-standard>
+        </region>
+        <region name="South Africa">
+            <policy-portfolio-standard name="bio-elec-constraint">
+                <market>South Africa</market>
+                <policyType>tax</policyType>
+                <constraint year="2025">30</constraint>
+                <constraint year="2030">30</constraint>
+                <constraint year="2035">30</constraint>
+                <constraint year="2040">30</constraint>
+                <constraint year="2045">30</constraint>
+                <constraint year="2050">30</constraint>
+            </policy-portfolio-standard>
+        </region>
+        <region name="South America_Northern">
+            <policy-portfolio-standard name="bio-elec-constraint">
+                <market>South America_Northern</market>
+                <policyType>tax</policyType>
+                <constraint year="2025">30</constraint>
+                <constraint year="2030">30</constraint>
+                <constraint year="2035">30</constraint>
+                <constraint year="2040">30</constraint>
+                <constraint year="2045">30</constraint>
+                <constraint year="2050">30</constraint>
+            </policy-portfolio-standard>
+        </region>
+        <region name="South America_Southern">
+            <policy-portfolio-standard name="bio-elec-constraint">
+                <market>South America_Southern</market>
+                <policyType>tax</policyType>
+                <constraint year="2025">30</constraint>
+                <constraint year="2030">30</constraint>
+                <constraint year="2035">30</constraint>
+                <constraint year="2040">30</constraint>
+                <constraint year="2045">30</constraint>
+                <constraint year="2050">30</constraint>
+            </policy-portfolio-standard>
+        </region>
+        <region name="South Asia">
+            <policy-portfolio-standard name="bio-elec-constraint">
+                <market>South Asia</market>
+                <policyType>tax</policyType>
+                <constraint year="2025">30</constraint>
+                <constraint year="2030">30</constraint>
+                <constraint year="2035">30</constraint>
+                <constraint year="2040">30</constraint>
+                <constraint year="2045">30</constraint>
+                <constraint year="2050">30</constraint>
+            </policy-portfolio-standard>
+        </region>
+        <region name="South Korea">
+            <policy-portfolio-standard name="bio-elec-constraint">
+                <market>South Korea</market>
+                <policyType>tax</policyType>
+                <constraint year="2025">30</constraint>
+                <constraint year="2030">30</constraint>
+                <constraint year="2035">30</constraint>
+                <constraint year="2040">30</constraint>
+                <constraint year="2045">30</constraint>
+                <constraint year="2050">30</constraint>
+            </policy-portfolio-standard>
+        </region>
+        <region name="Southeast Asia">
+            <policy-portfolio-standard name="bio-elec-constraint">
+                <market>Southeast Asia</market>
+                <policyType>tax</policyType>
+                <constraint year="2025">30</constraint>
+                <constraint year="2030">30</constraint>
+                <constraint year="2035">30</constraint>
+                <constraint year="2040">30</constraint>
+                <constraint year="2045">30</constraint>
+                <constraint year="2050">30</constraint>
+            </policy-portfolio-standard>
+        </region>
+        <region name="Taiwan">
+            <policy-portfolio-standard name="bio-elec-constraint">
+                <market>Taiwan</market>
+                <policyType>tax</policyType>
+                <constraint year="2025">30</constraint>
+                <constraint year="2030">30</constraint>
+                <constraint year="2035">30</constraint>
+                <constraint year="2040">30</constraint>
+                <constraint year="2045">30</constraint>
+                <constraint year="2050">30</constraint>
+            </policy-portfolio-standard>
+        </region>
+        <region name="Argentina">
+            <policy-portfolio-standard name="bio-elec-constraint">
+                <market>Argentina</market>
+                <policyType>tax</policyType>
+                <constraint year="2025">30</constraint>
+                <constraint year="2030">30</constraint>
+                <constraint year="2035">30</constraint>
+                <constraint year="2040">30</constraint>
+                <constraint year="2045">30</constraint>
+                <constraint year="2050">30</constraint>
+            </policy-portfolio-standard>
+        </region>
+        <region name="Colombia">
+            <policy-portfolio-standard name="bio-elec-constraint">
+                <market>Colombia</market>
+                <policyType>tax</policyType>
+                <constraint year="2025">30</constraint>
+                <constraint year="2030">30</constraint>
+                <constraint year="2035">30</constraint>
+                <constraint year="2040">30</constraint>
+                <constraint year="2045">30</constraint>
+                <constraint year="2050">30</constraint>
+            </policy-portfolio-standard>
+        </region>
+	<region name="Uruguay">
+            <policy-portfolio-standard name="bio-elec-constraint">
+                <market>Colombia</market>
+                <policyType>tax</policyType>
+                <constraint year="2025">30</constraint>
+                <constraint year="2030">30</constraint>
+                <constraint year="2035">30</constraint>
+                <constraint year="2040">30</constraint>
+                <constraint year="2045">30</constraint>
+                <constraint year="2050">30</constraint>
+            </policy-portfolio-standard>
+        </region>	
+	<region name="Paraguay">
+            <policy-portfolio-standard name="bio-elec-constraint">
+                <market>Colombia</market>
+                <policyType>tax</policyType>
+                <constraint year="2025">30</constraint>
+                <constraint year="2030">30</constraint>
+                <constraint year="2035">30</constraint>
+                <constraint year="2040">30</constraint>
+                <constraint year="2045">30</constraint>
+                <constraint year="2050">30</constraint>
+            </policy-portfolio-standard>
+        </region>
+    </world>
+</scenario>

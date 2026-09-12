@@ -1,0 +1,1129 @@
+<?xml version="1.0" encoding="UTF-8"?><scenario>
+    <world>
+        <global-technology-database>
+            <location-info sector-name="elec_biomass (conv)" subsector-name="biomass (conv)">
+                <technology name="biomass (conv) (once through)">
+                    <period year="2020">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2025">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2030">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2035">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2040">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2045">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2050">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2055">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2060">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2065">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2070">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2075">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2080">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2085">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2090">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2095">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2100">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                </technology>
+                <technology name="biomass (conv) (seawater)">
+                    <period year="2020">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2025">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2030">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2035">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2040">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2045">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2050">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2055">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2060">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2065">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2070">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2075">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2080">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2085">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2090">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2095">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2100">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                </technology>
+                <technology name="biomass (conv) (recirculating)">
+                    <period year="2020">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2025">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2030">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2035">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2040">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2045">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2050">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2055">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2060">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2065">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2070">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2075">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2080">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2085">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2090">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2095">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2100">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                </technology>
+                <technology name="biomass (conv) (cooling pond)">
+                    <period year="2020">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2025">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2030">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2035">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2040">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2045">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2050">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2055">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2060">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2065">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2070">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2075">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2080">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2085">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2090">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2095">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2100">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                </technology>
+                <technology name="biomass (conv) (dry cooling)">
+                    <period year="2020">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2025">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2030">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2035">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2040">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2045">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2050">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2055">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2060">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2065">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2070">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2075">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2080">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2085">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2090">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2095">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2100">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                </technology>
+            </location-info>
+            <location-info sector-name="elec_biomass (IGCC)" subsector-name="biomass (IGCC)">
+                <technology name="biomass (IGCC) (once through)">
+                    <period year="2020">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2025">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2030">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2035">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2040">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2045">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2050">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2055">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2060">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2065">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2070">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2075">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2080">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2085">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2090">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2095">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2100">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                </technology>
+                <technology name="biomass (IGCC) (seawater)">
+                    <period year="2020">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2025">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2030">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2035">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2040">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2045">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2050">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2055">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2060">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2065">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2070">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2075">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2080">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2085">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2090">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2095">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2100">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                </technology>
+                <technology name="biomass (IGCC) (recirculating)">
+                    <period year="2020">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2025">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2030">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2035">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2040">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2045">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2050">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2055">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2060">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2065">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2070">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2075">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2080">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2085">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2090">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2095">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2100">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                </technology>
+                <technology name="biomass (IGCC) (dry cooling)">
+                    <period year="2020">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2025">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2030">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2035">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2040">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2045">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2050">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2055">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2060">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2065">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2070">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2075">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2080">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2085">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2090">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2095">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2100">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                </technology>
+            </location-info>
+            <location-info sector-name="elec_biomass (conv CCS)" subsector-name="biomass (conv CCS)">
+                <technology name="biomass (conv CCS) (once through)">
+                    <period year="2020">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2025">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2030">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2035">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2040">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2045">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2050">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2055">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2060">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2065">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2070">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2075">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2080">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2085">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2090">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2095">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2100">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                </technology>
+                <technology name="biomass (conv CCS) (seawater)">
+                    <period year="2020">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2025">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2030">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2035">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2040">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2045">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2050">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2055">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2060">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2065">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2070">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2075">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2080">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2085">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2090">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2095">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2100">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                </technology>
+                <technology name="biomass (conv CCS) (recirculating)">
+                    <period year="2020">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2025">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2030">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2035">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2040">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2045">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2050">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2055">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2060">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2065">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2070">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2075">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2080">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2085">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2090">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2095">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2100">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                </technology>
+                <technology name="biomass (conv CCS) (dry cooling)">
+                    <period year="2020">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2025">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2030">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2035">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2040">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2045">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2050">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2055">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2060">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2065">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2070">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2075">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2080">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2085">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2090">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2095">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2100">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                </technology>
+            </location-info>
+            <location-info sector-name="elec_biomass (IGCC CCS)" subsector-name="biomass (IGCC CCS)">
+                <technology name="biomass (IGCC CCS) (once through)">
+                    <period year="2020">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2025">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2030">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2035">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2040">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2045">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2050">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2055">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2060">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2065">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2070">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2075">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2080">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2085">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2090">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2095">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2100">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                </technology>
+                <technology name="biomass (IGCC CCS) (seawater)">
+                    <period year="2020">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2025">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2030">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2035">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2040">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2045">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2050">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2055">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2060">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2065">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2070">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2075">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2080">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2085">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2090">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2095">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2100">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                </technology>
+                <technology name="biomass (IGCC CCS) (recirculating)">
+                    <period year="2020">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2025">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2030">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2035">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2040">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2045">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2050">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2055">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2060">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2065">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2070">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2075">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2080">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2085">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2090">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2095">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2100">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                </technology>
+                <technology name="biomass (IGCC CCS) (dry cooling)">
+                    <period year="2020">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2025">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2030">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2035">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2040">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2045">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2050">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2055">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2060">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2065">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2070">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2075">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2080">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2085">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2090">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2095">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2100">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                </technology>
+            </location-info>
+            <location-info sector-name="electricity" subsector-name="biomass">
+                <technology name="biomass (conv)">
+                    <period year="2020">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2025">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2030">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2035">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2040">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2045">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2050">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2055">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2060">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2065">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2070">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2075">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2080">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2085">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2090">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2095">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2100">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                </technology>
+                <technology name="biomass (IGCC)">
+                    <period year="2020">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2025">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2030">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2035">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2040">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2045">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2050">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2055">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2060">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2065">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2070">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2075">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2080">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2085">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2090">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2095">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2100">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                </technology>
+                <technology name="biomass (IGCC CCS)">
+                    <period year="2020">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2025">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2030">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2035">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2040">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2045">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2050">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2055">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2060">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2065">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2070">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2075">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2080">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2085">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2090">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2095">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2100">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                </technology>
+                <technology name="biomass (conv CCS)">
+                    <period year="2020">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2025">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2030">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2035">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2040">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2045">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2050">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2055">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2060">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2065">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2070">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2075">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2080">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2085">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2090">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2095">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                    <period year="2100">
+                        <input-tax name="bio-elec-constraint"/>
+                    </period>
+                </technology>
+            </location-info>
+        </global-technology-database>
+    </world>
+</scenario>
