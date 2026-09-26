@@ -1,5 +1,8 @@
 # khalil_etal_2026_applied_energy
 ---
+**Abstract**
+iuiguihiuhu
+---
 
 **Input data**
 1. GCAM-LAC v6 inputs to be added to relevant folders
