@@ -11,6 +11,13 @@ Zenodo link
 ## Journal Reference
 Paper link
 
+## Contributing Models
+This section provides details regarding the models we ran as part of this study.
+| Model | Version | Link |
+|:---|:---|---:|
+| GCAM-LAC | v6 | 0.31 |
+| GridPath | v8.2 | 0.44 |
+
 ## Input data
 1. GCAM-LAC v6 inputs to be added to relevant folders
 2. 
