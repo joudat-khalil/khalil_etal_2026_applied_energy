@@ -1,1 +1,1 @@
-Download the files from 'xml' folder in 'gcam_data' from the Zenodo repository (link) and add to your xml folder.
+Download the files from 'xml' and 'ext_data' folder in 'gcam_data' from the Zenodo repository (https://zenodo.org/uploads/22718705) and replace/add to your corresponding folders. Update the path in configuration files according to your directory
