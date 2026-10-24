@@ -1,4 +1,6 @@
-# khalil_etal_2026_applied_energy
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4776435.svg)](https://doi.org/10.5281/zenodo.22718705)
+
+# Soft-linking Integrated Assessment and Power System Models to Assess Grid Impacts of Economy-Wide Decarbonization: Insights from Mercosur+ Region
 
 
 ## Abstract
