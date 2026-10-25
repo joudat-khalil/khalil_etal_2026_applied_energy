@@ -46,7 +46,7 @@ For the Mercosur+ study, we replaced some of default files in GCAM with modified
 |Modified XML files | gcam_data/xml | Zenodo
 
 ### 2. Figure Scripts
-In the Figures folder, we provide scripts that were used to post process model outputs to produce figures in the main paper.
+We also provide scripts (/Figures) for reproducing key figures in our paper. Before running each script, make sure you have changed all the directories according to your data and file locations. You can change your desired output locations in the scripts.
 
 ### 3. Output Data
 For broader use, we provide output dataset from model runs for all scenarios in the zenodo repository.
