@@ -36,8 +36,9 @@ This section provides details regarding the models we ran as part of this study.
 
 ### 1. Input Data
 #### File Modification and Replacement
-For the Mercosur+ study, we replaced some of default files in GCAM with modified files listed in Table 3 to better represent dynamics of the region. This includes separating Paraguay and Chile as an individual GCAM region and adding socioeconomic data and technoeconomic parameters for Chile in GCAM, etc. 
+For the Mercosur+ study, we replaced some of default files in GCAM with modified files listed in [Table 2](#table-2) to better represent dynamics of the region. This includes separating Paraguay and Chile as an individual GCAM region and adding socioeconomic data and technoeconomic parameters for Chile in GCAM, etc. 
 
+<a id="table-2"></a>
 **Table 2:** Files replaced in GCAM for model modifications.
 | File Category | Directory | Repository|
 |:------|:------|:------|
