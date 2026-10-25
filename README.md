@@ -13,6 +13,8 @@ Paper Citation
 
 ## Contributing Models
 This section provides details regarding the models we ran as part of this study.
+
+**Table 1:** Model repository and DOI links.
 | Model | Version | Link |
 |:---|:---|:---|
 | GCAM-LAC | v6 | https://doi.org/10.5281/zenodo.3897519 |
@@ -21,9 +23,15 @@ This section provides details regarding the models we ran as part of this study.
 ## Data Reference
 
 ### 1. Input Data
-1. GCAM-LAC v6 inputs to be added to relevant folders
-2. 
+ 
 #### File Modification and Replacement
 For the Mercosur+ study, we replaced some of default files in GCAM with modified files listed in Table 3 to better represent dynamics of the region. This includes separating Paraguay and Chile as an individual GCAM region and adding socioeconomic data and technoeconomic parameters for Chile in GCAM, etc.
+
+**Table 2:** Files replaced in GCAM for model modifications.
+| File Category | Model |
+|:------|:------|
+|aglu | GCAM-LAC | 
+| Electricity Data | GridPath |
+
 ### 2. Output Data
 For broader use, we provide output dataset from model runs for all scenarios in the zenodo repository
