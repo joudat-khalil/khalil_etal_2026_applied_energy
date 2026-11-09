@@ -58,13 +58,13 @@ For broader use, we provide output dataset from model runs for all scenarios in 
 [↑ Back to Contents](#contents)
 
 ## Soft Linking Models
-The economy-wide electricity demand  and associated CO2 emissions from GCAM are used as boundary conditions in GridPath and is necessary to produce these intermediate input files for GridPath.
+Economy-wide electricity demand and associated CO2 emissions from GCAM serve as boundary conditions in GridPath and are processedto generate required intermediate input files for GridPath.
 
 ### 1. System Load File
-Electricity demand projections for GridPath are constructed by downscaling the annual-scale energy demand for buildings, industry and transport from GCAM into the month-hourly scale. Use DataFiles/GridPath/prep_load_gp.ipynb to prepare this file for each scenario.
+Electricity demand projections for GridPath are constructed by downscaling GCAM's annual-scale energy demand projections for the buildings, industry and transport sectors into month-hourly demand profiles. Use DataFiles/GridPath/prep_load_gp.ipynb to prepare this file for each scenario.
 
 ### 2. Emission Cap File
-Electricity sector’s annual CO₂ emissions from GCAM are also imposed as carbon-cap in GridPath. Electricity-sector carbon cap targets for GridPath are derived from GCAM's projected CO₂ emissions under each scenario. The following steps are applied:
+GCAM's projected electricity-sector CO₂ emissions are used to establish scenario-specific carbon cap targets for GridPath. The following steps are applied:
 
 - Extract GCAM's electricity sector emissions for each model period and aggregate by the region
 - Convert GCAM emissions from million metric tonnes of carbon (MtC) to million metric tonnes of CO₂ (MtCO₂) using the molecular weight ratio 44/12
