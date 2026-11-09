@@ -61,7 +61,7 @@ For broader use, we provide output dataset from model runs for all scenarios in 
 The economy-wide electricity demand  and associated CO2 emissions from GCAM are used as boundary conditions in GridPath and is necessary to produce these intermediate input files for GridPath.
 
 ### 1. System Load File
-Electricity demand projections for GridPath are constructed by downscaling the annual-scale energy demand for buildings, industry and transport from GCAM into the month-hourly scale. Use /prep_inputs/prep_load_gp.ipynb to prepare this file for each scenario.
+Electricity demand projections for GridPath are constructed by downscaling the annual-scale energy demand for buildings, industry and transport from GCAM into the month-hourly scale. Use DataFiles/GridPath/prep_load_gp.ipynb to prepare this file for each scenario.
 
 ### 2. Emission Cap File
 Electricity sector’s annual CO₂ emissions from GCAM are also imposed as carbon-cap in GridPath. Electricity-sector carbon cap targets for GridPath are derived from GCAM's projected CO₂ emissions under each scenario. The following steps are applied:
