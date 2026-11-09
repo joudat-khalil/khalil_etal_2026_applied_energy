@@ -8,6 +8,7 @@
 - [Journal Reference](#journal-reference)
 - [Contributing Models](#contributing-models)
 - [Data Reference](#data-reference)
+- [Soft Linking Models](#soft-linking-models)
 
 
 ## Abstract
@@ -54,4 +55,13 @@ We also provide scripts (/Figures) for reproducing key figures in our paper. Bef
 ### 3. Output Data
 For broader use, we provide output dataset from model runs for all scenarios in the zenodo repository.
 
+[↑ Back to Contents](#contents)
+
+## Soft Linking Models
+The economy-wide electricity demand  and associated CO2 emissions from GCAM are used as boundary conditions in GridPath and is necessary to produce these intermediate input files for GridPath.
+
+### 1. System Load File
+Electricity demand projections for GridPath are constructed by downscaling the annual-scale energy demand for buildings, industry and transport from GCAM into the month-hourly scale. Use /prep_inputs/prep_load_gp.ipynb to prepare this file for each scenario.
+
+### 2. Emission Cap File
 [↑ Back to Contents](#contents)
