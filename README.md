@@ -66,7 +66,7 @@ Electricity demand projections for GridPath are constructed by downscaling GCAM'
 ### 2. Emission Cap File
 GCAM's projected electricity-sector CO₂ emissions are used to establish scenario-specific carbon cap targets for GridPath. The following steps are applied:
 
-- Extract GCAM's electricity sector emissions for each model period and aggregate by the region
+- Extract GCAM's electricity sector emissions for each model period and aggregate across the selected region
 - Convert GCAM emissions from million metric tonnes of carbon (MtC) to million metric tonnes of CO₂ (MtCO₂) using the molecular weight ratio 44/12
 - Convert emissions from MtCO₂ to metric tonnes of CO₂ (tCO₂) by multiplying by 10⁶
 - Assign the aggregated emissions as scenario-specific, system-wide carbon cap targets for GridPath in each model period
