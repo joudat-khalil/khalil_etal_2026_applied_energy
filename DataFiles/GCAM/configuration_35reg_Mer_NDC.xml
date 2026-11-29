@@ -118,7 +118,6 @@
 		<Value name = "nuc_adj">../input_35reg_lac_chile_par_jkh/gcamdata/xml/addon_chile_calib/Nuclearprice_costadder_FF.xml</Value>	
 
 		<Value name = "NCRE_cf">../input_35reg_lac_chile_par_jkh/gcamdata/xml/addon_chile_calib/Capacity_Factors.xml</Value>
-		<!--<Value name = "gas_chile">../input_35reg_lac_chile_par_jkh/gcamdata/xml/addon_chile_calib/Gas_Chile_v1.xml</Value>-->
 		<Value name = "bio_ceiling">../input_35reg_lac_chile_par_jkh/gcamdata/xml/addon_chile_calib/bio-elec-constraint_1x2020_modify.xml</Value>	
 		<Value name = "bio_ceiling_mkt">../input_35reg_lac_chile_par_jkh/gcamdata/xml/addon_chile_calib/bio-elec-constraint-link.xml</Value>
 
@@ -128,7 +127,6 @@
 
         <Value name = "row_pol">../input_35reg_lac_chile_par_jkh/gcamdata/xml/GCAM_LAC35_scenario_files/ROW_GHG_constraint.xml</Value>
         <Value name = "row_pol_link">../input_35reg_lac_chile_par_jkh/gcamdata/xml/GCAM_LAC35_scenario_files/ROW_ghg_link.xml</Value>
-       	<!--<Value name = "dac">../input_35reg_lac_chile_par_jkh/gcamdata/xml/dac_ssp2.xml</Value>-->
 
 		
 	</ScenarioComponents>
