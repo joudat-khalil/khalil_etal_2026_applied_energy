@@ -1,6 +1,6 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4776435.svg)](https://doi.org/10.5281/zenodo.22718705)
 
-# Soft-linking Integrated Assessment and Power System Models to Assess Grid Impacts of Economy-Wide Decarbonization: Insights from Mercosur+ Region
+# Soft-linking Economy-wide and Power System Models to Assess Grid Impacts of Deep-decarbonization in Mercosur+
 
 ## Contents
 
